@@ -21,7 +21,7 @@
 
 <h3 data-importer="text" align="center">👩‍💻  About Me</h3>
 
-<h4 data-importer="text" align="center">  - 💻 I build AI automations, automated content systems, websites and apps, and I teach students. <br>- ⚡ In my free time, I run and hit the gym.</h4>
+<h4 data-importer="text" align="center">  - 💻 I build AI automations, automated content systems, websites and apps, and teach students as well. <br>- ⚡ I love to train, run and travel.</h4>
 
 ###
 
