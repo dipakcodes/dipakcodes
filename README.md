@@ -12,7 +12,7 @@
 
 ###
 <h1 align="center">Hi 👋, I'm Dipak</h1>
-<h3 align="center">A curious AI/ML Student from Kathmandu, Nepal.</h3>
+<h3 align="center">AI engineer and instructor from Kathmandu, Nepal.</h3>
 
 
 ###
@@ -21,7 +21,7 @@
 
 <h3 data-importer="text" align="center">👩‍💻  About Me</h3>
 
-<h4 data-importer="text" align="center">  - 📚 I'm currently learning AI/ML, RAG Systems, and Automations. <br>- ⚡ In my free time I like to go for a long run and hit the gym.</h4>
+<h4 data-importer="text" align="center">  - 💻 I build AI automations, websites and apps. <br>- 📚 I teach Python, AI/ML, AI automation, AI content creation and video editing. <br>- ⚙️ I also set up automated content systems as a service. <br>- ⚡ In my free time I like to go for a long run and hit the gym.</h4>
 
 ###
 
