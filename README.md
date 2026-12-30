@@ -41,7 +41,7 @@
 <p align="center">
 <a href="https://linkedin.com/in/itsdipak" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="itsdipak" height="30" width="40" /></a>
 <a href="https://kaggle.com/dipaksah00" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="dipaksah00" height="30" width="40" /></a>
-<a href="https://instagram.com/codewithdipak" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="codewithdipak" height="30" width="40" /></a>
+<a href="https://www.instagram.com/coder_daju/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="coder_daju" height="30" width="40" /></a>
 </p>
 
 
